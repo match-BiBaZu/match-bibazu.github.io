@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Explore the BiBaZu image-based aerodynamic part feeder, including the demonstration, code, datasets and publications.">
   <title>BiBaZu | The Image Based Aerodynamic Part Feeding System</title>
-  <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="stylesheet" href="styles.css?v=4">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -102,82 +102,84 @@
           </figure>
         </div>
         <p class="spec-note">Photos by Zoe-Marie Holm.</p>
-        <figure class="prototype-diagram" id="prototype-diagram" aria-labelledby="prototype-diagram-title">
-          <h3 id="prototype-diagram-title">BiBaZu Aerodynamic Feeding Prototype</h3>
-          <div class="prototype-diagram-artwork image-watermark">
-            <img src="assets/bibazu-aerodynamic-feeding-prototype.webp" width="3000" height="2000" loading="lazy" alt="CAD overview, side elevation and underside of the four-roller BiBaZu feeder, showing its floating camera, PTFE chute and pneumatic hardware">
-            <a class="diagram-hotspot" href="#component-camera" style="--x:53.0074%;--y:27.8646%" aria-label="1. Camera" tabindex="-1"></a>
-            <a class="diagram-hotspot" href="#component-chute" style="--x:48.7279%;--y:38.7123%" aria-label="2. Chute surface" tabindex="-1"></a>
-            <a class="diagram-hotspot" href="#component-belt" style="--x:56.8317%;--y:61.6985%" aria-label="3. Conveyor belt" tabindex="-1"></a>
-            <a class="diagram-hotspot" href="#component-nozzles" style="--x:23.4369%;--y:56.9325%" aria-label="5. Air nozzles" tabindex="-1"></a>
-            <a class="diagram-hotspot" href="#component-drive" style="--x:67.4615%;--y:66.0267%" aria-label="4. Conveyor drive" tabindex="-1"></a>
-            <a class="diagram-hotspot" href="#component-drive" style="--x:93.9966%;--y:65.1496%" aria-label="4. Conveyor drive" tabindex="-1"></a>
-            <a class="diagram-hotspot" href="#component-nozzles" style="--x:74.5849%;--y:57.0376%" aria-label="5. Air nozzles" tabindex="-1"></a>
-            <a class="diagram-hotspot" href="#component-reservoirs" style="--x:89.4113%;--y:63.0063%" aria-label="6. Air reservoirs" tabindex="-1"></a>
-            <a class="diagram-hotspot diagram-key-hotspot" href="#component-camera" style="--x:4.3000%;--y:82.8500%" aria-label="1. Camera" tabindex="-1"></a>
-            <a class="diagram-hotspot diagram-key-hotspot" href="#component-chute" style="--x:35.3000%;--y:82.8500%" aria-label="2. Chute surface" tabindex="-1"></a>
-            <a class="diagram-hotspot diagram-key-hotspot" href="#component-belt" style="--x:66.3000%;--y:82.8500%" aria-label="3. Conveyor belt" tabindex="-1"></a>
-            <a class="diagram-hotspot diagram-key-hotspot" href="#component-drive" style="--x:4.3000%;--y:88.2500%" aria-label="4. Conveyor drive" tabindex="-1"></a>
-            <a class="diagram-hotspot diagram-key-hotspot" href="#component-nozzles" style="--x:35.3000%;--y:88.2500%" aria-label="5. Air nozzles" tabindex="-1"></a>
-            <a class="diagram-hotspot diagram-key-hotspot" href="#component-reservoirs" style="--x:66.3000%;--y:88.2500%" aria-label="6. Air reservoirs" tabindex="-1"></a>
-          </div>
-          <figcaption>Select a number to jump to its component specification. <a href="assets/bibazu-aerodynamic-feeding-prototype.webp">View full-size drawing</a>.</figcaption>
-          <ol class="diagram-legend" aria-label="Numbered prototype components">
-            <li><a href="#component-camera"><span class="component-number">1</span> Camera</a></li>
-            <li><a href="#component-chute"><span class="component-number">2</span> Chute surface</a></li>
-            <li><a href="#component-belt"><span class="component-number">3</span> Conveyor belt</a></li>
-            <li><a href="#component-drive"><span class="component-number">4</span> Conveyor drive</a></li>
-            <li><a href="#component-nozzles"><span class="component-number">5</span> Air nozzles</a></li>
-            <li><a href="#component-reservoirs"><span class="component-number">6</span> Air reservoirs</a></li>
-          </ol>
-        </figure>
-        <section class="prototype-specs" aria-labelledby="specs-title">
-          <h3 id="specs-title">Prototype specifications</h3>
-          <table class="spec-table hardware-specs" aria-label="Prototype specifications">
-            <thead>
-              <tr><th scope="col">Component</th><th scope="col">Quantity</th><th scope="col">Specification</th></tr>
-            </thead>
-            <tbody>
-              <tr id="component-chute" tabindex="-1"><th scope="row"><span class="component-number" aria-hidden="true">2</span> Chute surface</th><td>2</td><td>Polytetrafluoroethylene (PTFE) plates, each 1,000 × 150 mm with 4 mm holes</td></tr>
-              <tr id="component-belt" tabindex="-1"><th scope="row"><span class="component-number" aria-hidden="true">3</span> Conveyor belt</th><td>1</td><td>Polyethylene mesh belt, 3,500 mm long with a 1 mm grid size</td></tr>
-              <tr id="component-drive" tabindex="-1"><th scope="row"><span class="component-number" aria-hidden="true">4</span> Conveyor drive</th><td>2</td><td><a href="https://www.beckhoff.com/en-en/products/motion/rotary-servomotors/am8100-servomotors-for-compact-drive-technology/am8112.html">Beckhoff AM8112</a> servo motors with 32:1 gearboxes and 50 mm rollers</td></tr>
-              <tr id="component-nozzles" tabindex="-1"><th scope="row"><span class="component-number" aria-hidden="true">5</span> Air nozzles</th><td>24</td><td><a href="https://www.lechler.com/my-en/products/general-industry/airnozzles/flat-jet-nozzles/series600-484-56">Lechler Series 600.484.56</a> nozzles in four arrays of six</td></tr>
-              <tr><th scope="row">Fast-switching valves</th><td>24</td><td><a href="https://ftp.festo.com/Public/PNEUMATIC/SOFTWARE_SERVICE/Datasheet/EN_US/567790.pdf">Festo MHJ9-QS-6-HF</a> solenoid valves, one per nozzle</td></tr>
-              <tr id="component-reservoirs" tabindex="-1"><th scope="row"><span class="component-number" aria-hidden="true">6</span> Air reservoirs</th><td>4 shown</td><td><a href="https://www.festo.com/de/de/a/160236">Festo CRVZS-2</a> compressed-air reservoirs (2 L each) in the CAD layout</td></tr>
-              <tr><th scope="row">Pressure regulation</th><td>2</td><td><a href="https://www.festo.com/us/en/p/motion-terminal-id_VTEM">Festo Motion Terminal VTEM</a></td></tr>
-              <tr><th scope="row">Workpiece sensing</th><td>8</td><td><a href="https://industry.panasonic.com/global/en/products/fasys/sensor/photoelectric/number/ex-13eb">Panasonic EX-13EB</a> light-barrier sensors, two per nozzle array</td></tr>
-              <tr id="component-camera" tabindex="-1"><th scope="row"><span class="component-number" aria-hidden="true">1</span> Camera</th><td>1</td><td><a href="https://www.baumer.com/int/en/product-overview/industrial-cameras-image-processing/industrial-cameras/lxseries/vlxtcameras/10-gigecameras-with-copper-cable-10gbase-t-/vlxt-i/vlxt-28m-i/p/42399">Baumer VLXT-28M.I</a></td></tr>
-              <tr><th scope="row">Camera lens</th><td>1</td><td><a href="https://www.optowl.com/en/_assets/data/FL-CC2514-5M.pdf">Ricoh FL-CC2514-5M</a> lens (25 mm, 5 MP)</td></tr>
-              <tr><th scope="row">Image recognition model</th><td>—</td><td><a href="https://docs.ultralytics.com/models/yolo26">YOLO26n</a></td></tr>
-              <tr><th scope="row">Lighting</th><td>2</td><td><a href="https://neewer.com/products/neewer-upgraded-660-pro-ii-2-pack-rgb-led-video-light-66601573">Neewer RGB660 Pro II</a> panels</td></tr>
-              <tr><th scope="row">Control</th><td>1</td><td><a href="https://www.beckhoff.com/en-en/products/ipc/pcs/c60xx-ultra-compact-industrial-pcs/c6043-0090.html">Beckhoff C6043 IPC</a> with Intel Core i9 CPU and NVIDIA 2000 GPU, running <a href="https://www.beckhoff.com/en-en/products/automation/twincat/">TwinCAT</a> with a 1 ms PLC task cycle and <a href="https://www.beckhoff.com/en-en/products/i-o/ethercat/">EtherCAT</a> I/O</td></tr>
-            </tbody>
-          </table>
-          <table class="spec-table" id="performance-specifications">
-            <caption>Performance specifications</caption>
-            <thead>
-              <tr><th scope="col">Limit</th><th scope="col">Value</th></tr>
-            </thead>
-            <tbody>
-              <tr><th scope="row">Maximum supply pressure</th><td>6 bar per nozzle</td></tr>
-              <tr><th scope="row">Maximum tested workpiece mass</th><td>74 g</td></tr>
-              <tr><th scope="row">Maximum tested workpiece dimension</th><td>80 mm</td></tr>
-              <tr><th scope="row">Maximum tested feed rate</th><td>60 parts/min</td></tr>
-            </tbody>
-          </table>
-          <table class="spec-table">
-            <caption>Conveyor settings and calculated feed rates</caption>
-            <thead>
-              <tr><th scope="col">Belt speed</th><th scope="col">Workpiece pitch</th><th scope="col">Calculated rate</th><th scope="col">Status</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>100 mm/s</td><td>200 mm (20 cm)</td><td>30 parts/min</td><td>Tested</td></tr>
-              <tr><td>200 mm/s</td><td>200 mm (20 cm)</td><td>60 parts/min</td><td>Tested</td></tr>
-              <tr><td>200 mm/s</td><td>100 mm (10 cm)</td><td>120 parts/min</td><td>Coming soon</td></tr>
-            </tbody>
-          </table>
-          <p class="spec-note">The tested workpiece pitch is 200 mm (20 cm). The 200 mm/s setting with 100 mm (10 cm) pitch is coming soon. Rates are calculated as belt speed divided by workpiece pitch, multiplied by 60.</p>
-          <p class="spec-note">Hardware reference · <a href="https://github.com/match-BiBaZu/BiBaZu_Big_Boi#hardware-and-connections">BiBaZu Big Boi</a></p>
+        <section class="prototype-diagram" id="prototype-diagram" aria-labelledby="prototype-diagram-title">
+          <h3 id="prototype-diagram-title">Product Drawing, Components and Specifications</h3>
+          <figure aria-label="BiBaZu Aerodynamic Feeding Prototype">
+            <div class="prototype-diagram-artwork image-watermark">
+              <img src="assets/bibazu-aerodynamic-feeding-prototype.webp?v=2" width="3000" height="2000" loading="lazy" alt="CAD overview, side elevation and underside of the four-roller BiBaZu feeder, showing its floating camera, PTFE chute and pneumatic hardware">
+              <a class="diagram-hotspot" href="#component-camera" style="--x:53.0074%;--y:27.8646%" aria-label="1. Camera" tabindex="-1"></a>
+              <a class="diagram-hotspot" href="#component-chute" style="--x:48.7279%;--y:38.7123%" aria-label="2. Chute surface" tabindex="-1"></a>
+              <a class="diagram-hotspot" href="#component-belt" style="--x:56.8317%;--y:61.6985%" aria-label="3. Conveyor belt" tabindex="-1"></a>
+              <a class="diagram-hotspot" href="#component-nozzles" style="--x:23.4369%;--y:56.9325%" aria-label="5. Air nozzles" tabindex="-1"></a>
+              <a class="diagram-hotspot" href="#component-drive" style="--x:67.4615%;--y:66.0267%" aria-label="4. Beckhoff AM8112 motor with 1:32 gearbox" tabindex="-1"></a>
+              <a class="diagram-hotspot" href="#component-drive" style="--x:93.9966%;--y:65.1496%" aria-label="4. Beckhoff AM8112 motor with 1:32 gearbox" tabindex="-1"></a>
+              <a class="diagram-hotspot" href="#component-nozzles" style="--x:74.5849%;--y:57.0376%" aria-label="5. Air nozzles" tabindex="-1"></a>
+              <a class="diagram-hotspot" href="#component-reservoirs" style="--x:89.4113%;--y:63.0063%" aria-label="6. Air reservoirs" tabindex="-1"></a>
+              <a class="diagram-hotspot diagram-key-hotspot" href="#component-camera" style="--x:4.3000%;--y:82.8500%" aria-label="1. Camera" tabindex="-1"></a>
+              <a class="diagram-hotspot diagram-key-hotspot" href="#component-chute" style="--x:35.3000%;--y:82.8500%" aria-label="2. Chute surface" tabindex="-1"></a>
+              <a class="diagram-hotspot diagram-key-hotspot" href="#component-belt" style="--x:66.3000%;--y:82.8500%" aria-label="3. Conveyor belt" tabindex="-1"></a>
+              <a class="diagram-hotspot diagram-key-hotspot" href="#component-drive" style="--x:4.3000%;--y:88.2500%" aria-label="4. Beckhoff AM8112 motor with 1:32 gearbox" tabindex="-1"></a>
+              <a class="diagram-hotspot diagram-key-hotspot" href="#component-nozzles" style="--x:35.3000%;--y:88.2500%" aria-label="5. Air nozzles" tabindex="-1"></a>
+              <a class="diagram-hotspot diagram-key-hotspot" href="#component-reservoirs" style="--x:66.3000%;--y:88.2500%" aria-label="6. Air reservoirs" tabindex="-1"></a>
+            </div>
+            <figcaption>Select a number to jump to its component specification. <a href="assets/bibazu-aerodynamic-feeding-prototype.webp?v=2">View full-size drawing</a> · <a href="assets/bibazu-aerodynamic-feeding-prototype.pdf" download>Download PDF</a></figcaption>
+            <ol class="diagram-legend" aria-label="Numbered prototype components">
+              <li><a href="#component-camera"><span class="component-number">1</span> Camera</a></li>
+              <li><a href="#component-chute"><span class="component-number">2</span> Chute surface</a></li>
+              <li><a href="#component-belt"><span class="component-number">3</span> Conveyor belt</a></li>
+              <li><a href="#component-drive"><span class="component-number">4</span> Beckhoff AM8112 motors</a></li>
+              <li><a href="#component-nozzles"><span class="component-number">5</span> Air nozzles</a></li>
+              <li><a href="#component-reservoirs"><span class="component-number">6</span> Air reservoirs</a></li>
+            </ol>
+          </figure>
+          <section class="prototype-specs" aria-labelledby="specs-title">
+            <h4 id="specs-title">Component specifications</h4>
+            <table class="spec-table hardware-specs" aria-label="Prototype specifications">
+              <thead>
+                <tr><th scope="col">Component</th><th scope="col">Quantity</th><th scope="col">Specification</th></tr>
+              </thead>
+              <tbody>
+                <tr id="component-chute" tabindex="-1"><th scope="row"><span class="component-number" aria-hidden="true">2</span> Chute surface</th><td>2</td><td>Polytetrafluoroethylene (PTFE) plates, each 1,000 × 150 mm with 4 mm holes</td></tr>
+                <tr id="component-belt" tabindex="-1"><th scope="row"><span class="component-number" aria-hidden="true">3</span> Conveyor belt</th><td>1</td><td>Polyethylene mesh belt, 3,500 mm long with a 1 mm grid size</td></tr>
+                <tr id="component-drive" tabindex="-1"><th scope="row"><span class="component-number" aria-hidden="true">4</span> Conveyor drive</th><td>2</td><td><a href="https://www.beckhoff.com/en-en/products/motion/rotary-servomotors/am8100-servomotors-for-compact-drive-technology/am8112.html">Beckhoff AM8112</a> servomotors, each with an attached 1:32 gearbox, driving 50 mm rollers</td></tr>
+                <tr id="component-nozzles" tabindex="-1"><th scope="row"><span class="component-number" aria-hidden="true">5</span> Air nozzles</th><td>24</td><td><a href="https://www.lechler.com/my-en/products/general-industry/airnozzles/flat-jet-nozzles/series600-484-56">Lechler Series 600.484.56</a> nozzles in four arrays of six</td></tr>
+                <tr><th scope="row">Fast-switching valves</th><td>24</td><td><a href="https://ftp.festo.com/Public/PNEUMATIC/SOFTWARE_SERVICE/Datasheet/EN_US/567790.pdf">Festo MHJ9-QS-6-HF</a> solenoid valves, one per nozzle</td></tr>
+                <tr id="component-reservoirs" tabindex="-1"><th scope="row"><span class="component-number" aria-hidden="true">6</span> Air reservoirs</th><td>4 shown</td><td><a href="https://www.festo.com/de/de/a/160236">Festo CRVZS-2</a> compressed-air reservoirs (2 L each) in the CAD layout</td></tr>
+                <tr><th scope="row">Pressure regulation</th><td>2</td><td><a href="https://www.festo.com/us/en/p/motion-terminal-id_VTEM">Festo Motion Terminal VTEM</a></td></tr>
+                <tr><th scope="row">Workpiece sensing</th><td>8</td><td><a href="https://industry.panasonic.com/global/en/products/fasys/sensor/photoelectric/number/ex-13eb">Panasonic EX-13EB</a> light-barrier sensors, two per nozzle array</td></tr>
+                <tr id="component-camera" tabindex="-1"><th scope="row"><span class="component-number" aria-hidden="true">1</span> Camera</th><td>1</td><td><a href="https://www.baumer.com/int/en/product-overview/industrial-cameras-image-processing/industrial-cameras/lxseries/vlxtcameras/10-gigecameras-with-copper-cable-10gbase-t-/vlxt-i/vlxt-28m-i/p/42399">Baumer VLXT-28M.I</a></td></tr>
+                <tr><th scope="row">Camera lens</th><td>1</td><td><a href="https://www.optowl.com/en/_assets/data/FL-CC2514-5M.pdf">Ricoh FL-CC2514-5M</a> lens (25 mm, 5 MP)</td></tr>
+                <tr><th scope="row">Image recognition model</th><td>—</td><td><a href="https://docs.ultralytics.com/models/yolo26">YOLO26n</a></td></tr>
+                <tr><th scope="row">Lighting</th><td>2</td><td><a href="https://neewer.com/products/neewer-upgraded-660-pro-ii-2-pack-rgb-led-video-light-66601573">Neewer RGB660 Pro II</a> panels</td></tr>
+                <tr><th scope="row">Control</th><td>1</td><td><a href="https://www.beckhoff.com/en-en/products/ipc/pcs/c60xx-ultra-compact-industrial-pcs/c6043-0090.html">Beckhoff C6043 IPC</a> with Intel Core i9 CPU and NVIDIA 2000 GPU, running <a href="https://www.beckhoff.com/en-en/products/automation/twincat/">TwinCAT</a> with a 1 ms PLC task cycle and <a href="https://www.beckhoff.com/en-en/products/i-o/ethercat/">EtherCAT</a> I/O</td></tr>
+              </tbody>
+            </table>
+            <table class="spec-table" id="performance-specifications">
+              <caption>Performance specifications</caption>
+              <thead>
+                <tr><th scope="col">Limit</th><th scope="col">Value</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Maximum supply pressure</th><td>6 bar per nozzle</td></tr>
+                <tr><th scope="row">Maximum tested workpiece mass</th><td>74 g</td></tr>
+                <tr><th scope="row">Maximum tested workpiece dimension</th><td>80 mm</td></tr>
+                <tr><th scope="row">Maximum tested feed rate</th><td>60 parts/min</td></tr>
+              </tbody>
+            </table>
+            <table class="spec-table">
+              <caption>Conveyor settings and calculated feed rates</caption>
+              <thead>
+                <tr><th scope="col">Belt speed</th><th scope="col">Workpiece pitch</th><th scope="col">Calculated rate</th><th scope="col">Status</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>100 mm/s</td><td>200 mm (20 cm)</td><td>30 parts/min</td><td>Tested</td></tr>
+                <tr><td>200 mm/s</td><td>200 mm (20 cm)</td><td>60 parts/min</td><td>Tested</td></tr>
+                <tr><td>200 mm/s</td><td>100 mm (10 cm)</td><td>120 parts/min</td><td>Coming soon</td></tr>
+              </tbody>
+            </table>
+            <p class="spec-note">The tested workpiece pitch is 200 mm (20 cm). The 200 mm/s setting with 100 mm (10 cm) pitch is coming soon. Rates are calculated as belt speed divided by workpiece pitch, multiplied by 60.</p>
+            <p class="spec-note">Hardware reference · <a href="https://github.com/match-BiBaZu/BiBaZu_Big_Boi#hardware-and-connections">BiBaZu Big Boi</a></p>
+          </section>
         </section>
       </div>
     </section>

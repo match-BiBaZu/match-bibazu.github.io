@@ -81,7 +81,7 @@ h2 { margin-top: .25rem; font-size: clamp(1.9rem, 4vw, 3.2rem); line-height: 1.1
   border-radius: 50%;
 }
 .diagram-key-hotspot { height: min(24px, 5.2%); }
-.diagram-hotspot:hover, .diagram-hotspot:focus-visible { outline: 2px solid #d9eb9f; outline-offset: 1px; }
+.diagram-hotspot:hover, .diagram-hotspot:focus-visible { outline: 2px solid #50712f; outline-offset: 1px; }
 .diagram-legend {
   display: flex;
   flex-wrap: wrap;
@@ -107,7 +107,7 @@ h2 { margin-top: .25rem; font-size: clamp(1.9rem, 4vw, 3.2rem); line-height: 1.1
 .spec-table.hardware-specs tr:target > * { background: #e9f3ca; }
 
 .prototype-specs { max-width: 52rem; margin: 2.5rem auto 0; }
-.prototype-specs h3 { font-size: 1.3rem; }
+.prototype-specs h4 { margin: 0; font-size: 1.3rem; }
 .spec-table { width: 100%; margin-top: 1rem; border: 1px solid #a6b5a8; border-collapse: collapse; background: #fff; font-size: .92rem; }
 .spec-table caption { margin-bottom: .65rem; text-align: left; font-weight: 700; }
 .spec-table th, .spec-table td { padding: .75rem; border: 1px solid #a6b5a8; text-align: left; vertical-align: top; }
