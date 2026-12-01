@@ -67,6 +67,45 @@ h2 { margin-top: .25rem; font-size: clamp(1.9rem, 4vw, 3.2rem); line-height: 1.1
 }
 .watermark-left::after { left: clamp(.25rem, 2%, .75rem); right: auto; }
 
+.prototype-diagram { max-width: 52rem; margin: 2.5rem auto 0; }
+.prototype-diagram h3 { margin-bottom: .8rem; font-size: clamp(1.3rem, 3vw, 2rem); }
+.prototype-diagram-artwork.image-watermark::after { width: clamp(2rem, 12%, 5.5rem); }
+.diagram-hotspot {
+  position: absolute;
+  z-index: 1;
+  left: var(--x);
+  top: var(--y);
+  width: 24px;
+  height: 24px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+}
+.diagram-key-hotspot { height: min(24px, 5.2%); }
+.diagram-hotspot:hover, .diagram-hotspot:focus-visible { outline: 2px solid #d9eb9f; outline-offset: 1px; }
+.diagram-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem 1rem;
+  padding: 0;
+  margin: .8rem 0 0;
+  list-style: none;
+  font-size: .9rem;
+}
+.diagram-legend a { display: inline-flex; align-items: center; gap: .4rem; min-height: 28px; }
+.component-number {
+  display: inline-grid;
+  place-items: center;
+  width: 1.45rem;
+  height: 1.45rem;
+  border-radius: 50%;
+  background: var(--green);
+  color: var(--ink);
+  font-size: .8rem;
+  font-weight: 750;
+}
+.hardware-specs tr[id] { scroll-margin-top: 1rem; }
+.spec-table.hardware-specs tr:target > * { background: #e9f3ca; }
+
 .prototype-specs { max-width: 52rem; margin: 2.5rem auto 0; }
 .prototype-specs h3 { font-size: 1.3rem; }
 .spec-table { width: 100%; margin-top: 1rem; border: 1px solid #a6b5a8; border-collapse: collapse; background: #fff; font-size: .92rem; }
@@ -127,6 +166,7 @@ html:has(.gallery-viewer[open]) { overflow: hidden; }
 
 @media (max-width: 38rem) {
   .spec-table th, .spec-table td { padding: .55rem .45rem; }
+  .hardware-specs { overflow-wrap: anywhere; }
   .wrap { width: calc(100% - 2rem); }
   .bar { flex-wrap: wrap; }
   .project-logo { width: min(100%, 14rem); }
