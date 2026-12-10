@@ -69,6 +69,8 @@ h2 { margin-top: .25rem; font-size: clamp(1.9rem, 4vw, 3.2rem); line-height: 1.1
 
 .prototype-diagram { max-width: 52rem; margin: 2.5rem auto 0; }
 .prototype-diagram h3 { margin-bottom: .8rem; font-size: clamp(1.3rem, 3vw, 2rem); }
+.prototype-diagram > figure { max-width: 34rem; margin-inline: auto; }
+.prototype .prototype-diagram-artwork > img { aspect-ratio: auto; }
 .prototype-diagram-artwork.image-watermark::after { width: clamp(2rem, 12%, 5.5rem); }
 .diagram-hotspot {
   position: absolute;
@@ -80,7 +82,7 @@ h2 { margin-top: .25rem; font-size: clamp(1.9rem, 4vw, 3.2rem); line-height: 1.1
   transform: translate(-50%, -50%);
   border-radius: 50%;
 }
-.diagram-key-hotspot { height: min(24px, 5.2%); }
+.diagram-key-hotspot { height: min(24px, 2.7%); }
 .diagram-hotspot:hover, .diagram-hotspot:focus-visible { outline: 2px solid #50712f; outline-offset: 1px; }
 .diagram-legend {
   display: flex;
